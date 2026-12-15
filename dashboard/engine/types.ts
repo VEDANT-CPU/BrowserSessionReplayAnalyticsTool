@@ -8,7 +8,7 @@ export interface SnapshotEvent {
   type: 'snapshot'
   timestamp: number
   payload: {
-    html: string
+    dom: string
   }
 }
 
